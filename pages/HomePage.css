@@ -1,0 +1,28 @@
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.movie-grid > li {
+  min-width: 0;
+}
+
+.catalog-credits {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dedfe3;
+  color: #525866;
+  font-size: 0.875rem;
+}
+
+.catalog-credits img {
+  display: block;
+}
